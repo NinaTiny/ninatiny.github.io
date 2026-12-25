@@ -55,6 +55,6 @@ const LYRICS = [
   { time: 131, text: "今年的圣诞也要开开心心" },
   { time: 133.5, text: "Santa 带着礼物，驯鹿拉着车" },
   { time: 136, text: "小小汤圆，Merry Christmas！" },
-  { time: 141, text: "铃声响，脚步轻" },
-  { time: 147, text: "Nina 和汤圆，Merry Christmas！" }
+  { time: 140, text: "铃声响，脚步轻" },
+  { time: 147, text: "Nina，Merry Christmas！" }
 ];
