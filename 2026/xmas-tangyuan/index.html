@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#181a20">
+  <meta name="description" content="一份给 汤圆 的圣诞惊喜。">
+  <title>汤圆的圣诞派对 · For 汤圆</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./lyrics.js" defer></script>
+  <script src="./player.js" defer></script>
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+  <main class="page">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="回到首页"><span class="brand-star">✳</span> A LITTLE CHRISTMAS GIFT</a>
+      <span class="topbar-note">MADE FOR 汤圆 <span>✦</span></span>
+    </header>
+
+    <div class="layout">
+      <section class="player-panel" aria-label="音乐播放器">
+        <div class="eyebrow"><span class="live-dot"></span> A SONG JUST FOR YOU</div>
+        <button class="record-button" id="recordButton" type="button" aria-label="播放歌曲">
+          <span class="record-orbit orbit-one"></span>
+          <span class="record-orbit orbit-two"></span>
+          <span class="record-disc">
+            <span class="record-label">
+              <span class="label-star">✦</span>
+              <span class="label-small">MERRY</span>
+              <span class="label-name">汤圆</span>
+              <span class="label-small">CHRISTMAS</span>
+            </span>
+          </span>
+          <span class="record-badge" aria-hidden="true">♪</span>
+        </button>
+        <div class="song-info">
+          <p class="dedication">FOR OUR LITTLE FLUFFBALL <span>✦</span></p>
+          <h1>汤圆的<br>圣诞派对<span>。</span></h1>
+          <p class="subtitle">送给 汤圆 的圣诞限定惊喜</p>
+        </div>
+        <div class="player-controls">
+          <label class="sr-only" for="seek">播放进度</label>
+          <input id="seek" class="range seek" type="range" min="0" max="0" step="0.01" value="0" aria-valuetext="00:00">
+          <div class="time-row"><span id="currentTime">00:00</span><span id="duration">--:--</span></div>
+          <div class="controls-row">
+            <button type="button" class="icon-button" id="repeat" aria-label="开启单曲循环" aria-pressed="false" title="单曲循环">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 2l4 4-4 4M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4m14-1v2a3 3 0 0 1-3 3H3"/></svg>
+            </button>
+            <button type="button" class="play-button" id="play" aria-label="播放">
+              <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+              <svg class="pause-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h4v14H7zm6 0h4v14h-4z"/></svg>
+            </button>
+            <a class="icon-button download" href="./demo/tangyuan-xmas.m4a" download title="下载歌曲" aria-label="下载歌曲">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v3h16v-3"/></svg>
+            </a>
+          </div>
+        </div>
+        <p id="playerMessage" class="player-message" role="status" aria-live="polite"></p>
+        <audio id="audio" preload="metadata" src="./demo/tangyuan-xmas.m4a"></audio>
+      </section>
+
+      <section class="lyrics-panel" aria-labelledby="lyricsTitle">
+        <div class="lyrics-heading">
+          <div>
+            <p class="section-kicker">A LITTLE SOMETHING TO SING ALONG</p>
+            <h2 id="lyricsTitle">一边听，一边看<span> ✳</span></h2>
+          </div>
+          <span class="lyrics-label">THE LYRICS <span>↘</span></span>
+        </div>
+        <div class="lyrics-viewport" id="lyricsViewport" tabindex="0" aria-label="歌词，点击任意一句跳转">
+          <div class="lyrics-list" id="lyricsList"></div>
+        </div>
+        <div class="lyrics-footer">
+          <span><span class="footer-dot"></span> 点击歌词，跳到喜欢的那一句</span>
+          <button type="button" id="follow">回到当前歌词 ↗</button>
+        </div>
+      </section>
+    </div>
+    <footer class="footer"><span>WITH LOVE, JUST FOR YOU</span><span>HO HO HO <span>✳</span></span></footer>
+  </main>
+</body>
+</html>
